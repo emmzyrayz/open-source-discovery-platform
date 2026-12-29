@@ -8,7 +8,7 @@ import {
 } from "@/lib/site";
 
 const description =
-  "Short answers to common questions about the Open Source Discovery Platform, listing projects, contributing, and getting in touch.";
+  "Short answers to common questions about Open Source Discovery Platform, listing a project, contributing and getting in touch.";
 
 export const metadata: Metadata = {
   title: "FAQ",
@@ -76,7 +76,7 @@ export default function FaqPage() {
         <section className="py-6">
           <h2 className="mt-0">Are listed projects checked?</h2>
           <p>
-            The site owner looks at each one before listing it. A listing
+            Yes, each one is reviewed before it&apos;s listed. A listing
             isn&apos;t an endorsement, so read a project&apos;s own guides
             before you take part.
           </p>
@@ -96,9 +96,10 @@ export default function FaqPage() {
         <section className="py-6">
           <h2 className="mt-0">Will I hear back after submitting?</h2>
           <p>
-            If your project is listed, you&apos;ll see it on the projects page.
-            The site is run by one person, so there isn&apos;t a reply to every
-            submission.
+            There isn&apos;t a reply to every submission, but reviews usually
+            take about a week. If your project is accepted, you&apos;ll see it
+            on the projects page. If it hasn&apos;t appeared by then, it
+            probably wasn&apos;t accepted this time.
           </p>
         </section>
 

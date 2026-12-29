@@ -1,11 +1,11 @@
 name: Change, remove or report a listing
-description: Ask to change or remove a listed project, or report one that breaks the guidelines
+description: Ask to change or remove a listed project, or report one that breaks the listing rules
 title: "Listing: "
 body:
   - type: markdown
     attributes:
       value: |
-        Please read the [guidelines](https://open-source-discovery-platform.vercel.app/guidelines) first.
+        Please read the [listing rules](https://open-source-discovery-platform.vercel.app/guidelines) first.
   - type: dropdown
     id: request
     attributes:
@@ -13,7 +13,7 @@ body:
       options:
         - Change my listing
         - Remove my listing
-        - Report a listing that breaks the guidelines
+        - Report a listing that breaks the listing rules
         - Ask why my project was removed
     validations:
       required: true

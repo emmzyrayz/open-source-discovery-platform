@@ -73,7 +73,7 @@ export default function Privacy() {
       <ul>
         <li>
           <strong>Submissions</strong> are used to review projects and list the
-          ones that meet the guidelines.
+          ones that meet the listing rules.
         </li>
         <li>
           <strong>Technical data</strong> is used to deliver the site, keep it
@@ -88,12 +88,12 @@ export default function Privacy() {
 
       <h2>What is public</h2>
       <p>
-        If a project is approved, its name, repository link (including the
-        GitHub username or organisation in it), description, language,
-        frameworks, topics, kinds of help needed and the date it was added are
-        visible to everyone on this site. They are also in the site&apos;s
-        public GitHub repository, where earlier versions stay in the history
-        after a listing is changed or removed.
+        If a project is listed, its name, repository link (including the GitHub
+        username or organisation in it), description, language, frameworks,
+        topics, kinds of help needed and the date it was added are visible to
+        everyone on this site. They are also in the site&apos;s public GitHub
+        repository, where earlier versions stay in the history after a listing
+        is changed or removed.
       </p>
 
       <h2>Who else handles the data</h2>

@@ -139,5 +139,5 @@ chore: update dependencies
 
 ## Code review
 
-- A maintainer will review your pull request. Expect questions and suggestions; they're part of the process, not a judgement.
+- Your pull request will be reviewed. Expect questions and suggestions; they're part of the process, not a judgement.
 - Pull requests are merged with squash merge.
