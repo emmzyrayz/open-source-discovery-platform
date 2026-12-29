@@ -24,6 +24,7 @@ const fixtures: Project[] = [
     helpTypes: ["code", "docs"],
     topics: ["cli", "tooling"],
     language: "TypeScript",
+    frameworks: ["React", "Next.Js"],
   },
   {
     id: 2,
@@ -258,6 +259,15 @@ describe("filterProjects", () => {
       filterProjects(fixtures, { q: "  alpha    tool  " }).map((p) => p.slug),
     ).toEqual(["alpha-tool"]);
     expect(filterProjects(fixtures, { q: "   " })).toEqual(fixtures);
+  });
+
+  it("matches frameworks case-insensitively in search", () => {
+    expect(filterProjects(fixtures, { q: "REACT" }).map((p) => p.slug)).toEqual(
+      ["alpha-tool"],
+    );
+    expect(
+      filterProjects(fixtures, { q: "next.js cli" }).map((p) => p.slug),
+    ).toEqual(["alpha-tool"]);
   });
 
   it("searches by the GitHub owner's name", () => {

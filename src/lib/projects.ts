@@ -14,6 +14,7 @@ export interface Project {
   helpTypes: HelpType[];
   topics: string[];
   language?: string;
+  frameworks?: string[];
 }
 
 // JSON imports type `helpTypes` as plain strings, so narrow them here.
@@ -85,6 +86,7 @@ export function filterProjects(
         project.name,
         project.description,
         project.language ?? "",
+        ...(project.frameworks ?? []),
         getRepoDetails(project.repoUrl).owner,
         ...project.topics,
       ]

@@ -5,6 +5,7 @@
     "slug": "musical-match-saga",
     "repoUrl": "https://github.com/hannahro15/Musical-Match-Saga",
     "language": "JavaScript",
+    "frameworks": ["React"],
     "description": "A musical match-3 game for desktop and mobile browsers. Swap notes and symbols to clear the board, complete level objectives and beat the clock.",
     "addedOn": "2026-12-12",
     "helpTypes": ["code", "design", "testing"],

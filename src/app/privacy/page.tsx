@@ -13,7 +13,7 @@ export default function Privacy() {
       <div className="page-header">
         <h1>Privacy policy</h1>
         <p>
-          Last updated: <time dateTime="2026-12-21">21 December 2026</time>
+          Last updated: <time dateTime="2026-12-21">29 December 2026</time>
         </p>
       </div>
 
@@ -89,11 +89,11 @@ export default function Privacy() {
       <h2>What is public</h2>
       <p>
         If a project is approved, its name, repository link (including the
-        GitHub username or organisation in it), description, topics, kinds of
-        help needed and the date it was added are visible to everyone on this
-        site. They are also in the site&apos;s public GitHub repository, where
-        earlier versions stay in the history after a listing is changed or
-        removed.
+        GitHub username or organisation in it), description, language,
+        frameworks, topics, kinds of help needed and the date it was added are
+        visible to everyone on this site. They are also in the site&apos;s
+        public GitHub repository, where earlier versions stay in the history
+        after a listing is changed or removed.
       </p>
 
       <h2>Who else handles the data</h2>
