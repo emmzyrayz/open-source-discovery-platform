@@ -24,7 +24,7 @@ const fixtures: Project[] = [
     helpTypes: ["code", "docs"],
     topics: ["cli", "tooling"],
     language: "TypeScript",
-    frameworks: ["React", "Next.Js"],
+    frameworks: ["React", "Next.js"],
   },
   {
     id: 2,

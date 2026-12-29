@@ -13,7 +13,7 @@ export default function Privacy() {
       <div className="page-header">
         <h1>Privacy policy</h1>
         <p>
-          Last updated: <time dateTime="2026-12-21">29 December 2026</time>
+          Last updated: <time dateTime="2026-12-29">29 December 2026</time>
         </p>
       </div>
 
